@@ -1,6 +1,6 @@
 # R-Type · Irem M72 World
 
-A native Python translation of the World arcade game. Play the eight stages, the harder second loop and alternating two-player games. Leave the cabinet running for the original attract sequence. The map viewer and the [illustrated technical guide](docs/RType_Technical_Guide.html) explore the board behind the game.
+A native Python translation of the World arcade game. Play the eight stages, the harder second loop and alternating two-player games. Leave the cabinet running for the original attract sequence. The map viewer and the [illustrated technical guide](https://milkeybabes.github.io/R-Type/RType_Technical_Guide.html) explore the board behind the game.
 
 ## First launch
 
@@ -63,7 +63,7 @@ On the name screen choose a character with Left or Right and confirm with fire. 
 
 Map selection is separate from cabinet controls. While viewing a map, 1–8 select stages. F5, F6, F7 and single-step are inactive until you return to play.
 
-The [guide](docs/RType_Technical_Guide.html) works offline in a browser. JavaScript powers the interactive examples. Try the [switch decoder](docs/RType_Technical_Guide.html#dip35), [two-player score reader](docs/RType_Technical_Guide.html#ledger36), [chip layout](docs/RType_Technical_Guide.html#importdata) and [tile row decoder](docs/RType_Technical_Guide.html#bitplanes).
+The [guide](https://milkeybabes.github.io/R-Type/RType_Technical_Guide.html) also works offline. Open `docs/RType_Technical_Guide.html` in your browser. JavaScript powers the interactive examples. Try the [switch decoder](https://milkeybabes.github.io/R-Type/RType_Technical_Guide.html#dip35), [two-player score reader](https://milkeybabes.github.io/R-Type/RType_Technical_Guide.html#ledger36), [chip layout](https://milkeybabes.github.io/R-Type/RType_Technical_Guide.html#importdata) and [tile row decoder](https://milkeybabes.github.io/R-Type/RType_Technical_Guide.html#bitplanes).
 
 ## Repair and verification
 
@@ -77,7 +77,7 @@ The importer checks all twenty chips and verifies a temporary file before replac
 
 Run `python -m unittest tests.test_import tests.test_cabinet tests.test_direct tests.test_records tests.test_map_controls tests.test_table_behaviour` after import. The table tests cover all 96 battleship firing choices, the overlapping words in the Stage 7 carrier burst and the tile writer at 0EB82. For a longer check run `python -m tests.test_dual_loops`. It uses protection for most of the flight and lets each pilot lose a ship in the second loop.
 
-Startup tests run in batches and audio commands are mixed separately. The [direct Stage 8 trace](docs/RType_Technical_Guide.html#cpu36) records two one-tick score differences. The guide distinguishes software comparisons from measurements of a physical cabinet.
+Startup tests run in batches and audio commands are mixed separately. The [direct Stage 8 trace](https://milkeybabes.github.io/R-Type/RType_Technical_Guide.html#cpu36) records two one-tick score differences. The guide distinguishes software comparisons from measurements of a physical cabinet.
 
 ## Credits and use
 
